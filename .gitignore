@@ -1,0 +1,19 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+node_modules
+dist
+.env
+*.log
+.DS_Store
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.tgz
+.automaton/wallet.json
+.automaton/state.db
+
+# Fork: local session/handoff notes and runtime artifacts (not for publishing)
+SESSION-CONTEXT.md
+portfolio.json
+.automaton/
+
